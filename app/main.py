@@ -5,9 +5,9 @@ import numpy as np
 
 def flip_coin() -> None:
     my_dict = {}
-    for _ in range(10000):
+    for i in range(10000):
         count = 0
-        for _ in range(10):
+        for i in range(10):
             res = random.randint(0, 1)
             if res == 0:
                 count += 1
